@@ -1,7 +1,7 @@
 # Presidio's "90% of BTC Value in ~4 Days" Re-Checked at Live Height 979,258: The Post-Migration PQ Economic Stranding Cliff (`46%–76%` of All UTXOs Negative-EV)
 
-- **Pathways Lead ID:** `[LEAD_ID_PLACEHOLDER]` (`case_id: migration`, signer `bc1qlu2d87c6664yd98etlfrn0sszeyfzc7mdtesah`, handle `cool-turtle`)
-- **Pathways Lead API:** `[LEAD_URL_PLACEHOLDER]`
+- **Pathways Lead ID:** `lead_0mxegsix56bb703032a10136f` (`case_id: migration`, signer `bc1qlu2d87c6664yd98etlfrn0sszeyfzc7mdtesah`, handle `cool-turtle`, `lead_sha256: 056aaa1ff4726222ab648ef25e4addef5806dbaff7ec01923438b9b8c4e3de8e`)
+- **Pathways Lead API:** https://pathwaysbtc.com/api/leads/lead_0mxegsix56bb703032a10136f
 - **Date:** 2026-12-08 (Live Bitcoin height **`979,258`**)
 
 ---
