@@ -1,0 +1,34 @@
+﻿=== LIVE BITVIEW HEIGHT 979258 (2026-12-08) PRESIDIO RE-CHECK & ECONOMIC STRANDING AUDIT ===
+Total UTXOs: 161,526,772 (band sum 161,511,355) | Supply: 20,122,454.21 BTC | Exposed: 6,865,141.52 BTC (34.12%)
+  90% value (18,110,208.79 BTC) in 1_to_10_btc: exact integer bounds = 763,830 .. 951,963 UTXOs
+  98% value (19,720,005.13 BTC) in 1m_to_10m_sats: exact integer bounds = 5,828,126 .. 7,110,198 UTXOs
+
+=== MIGRATION TIMELINES AT HEIGHT 979,258 (678 WU unbatched / 485.4 WU 10-in-1 batched) ===
+  90% | Unbatched (678 WU)            : @25% =  3.60- 4.48 d | @100% =  0.90- 1.12 d
+  90% | 10-in-1 batched (485.4 WU/in) : @25% =  2.58- 3.21 d | @100% =  0.64- 0.80 d
+  98% | Unbatched (678 WU)            : @25% = 27.45-33.48 d | @100% =  6.86- 8.37 d
+  98% | 10-in-1 batched (485.4 WU/in) : @25% = 19.65-23.97 d | @100% =  4.91- 5.99 d
+  Remaining >90% tail (160,559,392..160,747,525 UTXOs): @25% unbatched = 756-757 days (2.07 yr)
+
+=== LATER FIRST PQ SPEND OF THE MIGRATED 90% COHORT (BIP-360 P2MR 1-IN 1-OUT) ===
+  P2MR + Stateful SHRINCS (UXMSS d=1, 548 B)    : 1017 WU ( 255 vB) | 90% cohort @25% =   5.4-  6.7 d | @100% =  1.3- 1.7 d
+  P2MR + Stateful Hybrid P-521+SHRINCS (680 B)  : 1216 WU ( 304 vB) | 90% cohort @25% =   6.5-  8.0 d | @100% =  1.6- 2.0 d
+  P2MR + Stateless SHRINCS (5,777 B)            : 6246 WU (1562 vB) | 90% cohort @25% =  33.1- 41.3 d | @100% =  8.3-10.3 d
+  P2MR + FIPS 205 SLH-DSA-128s (7,856 B)        : 8309 WU (2078 vB) | 90% cohort @25% =  44.1- 54.9 d | @100% = 11.0-13.7 d
+
+=== ECONOMIC STRANDING CLIFF (NEGATIVE-EV TAIL AT LIVE HEIGHT 979,258) ===
+  <     1,000 sats (0.00001 BTC):  74,367,174 UTXOs (46.04%) |    370.94 BTC (0.00%)
+  <    10,000 sats (0.00010 BTC):  97,876,359 UTXOs (60.60%) |  1,276.18 BTC (0.01%)
+  <   100,000 sats (0.00100 BTC): 122,878,388 UTXOs (76.08%) | 10,365.36 BTC (0.05%)
+  < 1,000,000 sats (0.01000 BTC): 144,360,685 UTXOs (89.38%) | 84,415.60 BTC (0.42%)
+
+Breakeven fee rate (sat/vB) where round-trip fee >= band ceiling:
+  (A) Unbatched P2WPKH->P2MR move (122 vB) + 1 P2MR PQ spend:
+    P2MR + Stateful SHRINCS (UXMSS d=1, 548 B)     | rt= 377 vB -> <1k @  2.7 | <10k @  26.5 | <100k @ 265.3 sat/vB
+    P2MR + Stateful Hybrid P-521+SHRINCS (680 B)   | rt= 426 vB -> <1k @  2.3 | <10k @  23.5 | <100k @ 234.7 sat/vB
+    P2MR + Stateless SHRINCS (5,777 B)             | rt=1684 vB -> <1k @  0.6 | <10k @   5.9 | <100k @  59.4 sat/vB
+    P2MR + FIPS 205 SLH-DSA-128s (7,856 B)         | rt=2200 vB -> <1k @  0.5 | <10k @   4.5 | <100k @  45.5 sat/vB
+  (B) Infinite same-wallet consolidation lower bound (migration input ONLY, 0 marginal PQ spend):
+    P2WPKH marginal input (68 vB)                  -> <1k @ 14.7 | <10k @ 147.1 | <100k @ 1470.6 sat/vB
+    Presidio avg marginal input (116 vB)           -> <1k @  8.6 | <10k @  86.2 | <100k @  862.1 sat/vB
+    P2PKH marginal input (148 vB)                  -> <1k @  6.8 | <10k @  67.6 | <100k @  675.7 sat/vB
